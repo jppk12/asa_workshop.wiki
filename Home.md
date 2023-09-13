@@ -5,5 +5,6 @@ Welcome to the asa_workshop wiki!
 pip install .
 '''
 
+# Examples
 '''
 sky_sim -ra <ra>
